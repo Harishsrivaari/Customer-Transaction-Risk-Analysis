@@ -1,0 +1,10 @@
+# Ignore large database
+SQL/transactions.db
+
+# Ignore large datasets
+Dataset/transactions.csv
+Dataset/clean_transactions.csv
+
+# Python cache
+__pycache__/
+*.pyc
