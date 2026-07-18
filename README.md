@@ -1,35 +1,121 @@
-📊 Customer Transaction Risk Analysis
+# 📊 Customer Transaction Risk Analysis
 
-Dashboard Preview (Image)
+An end-to-end **Data Analytics Project** that analyzes customer transaction data using **Python, SQL, SQLite, and Power BI** to identify fraud patterns, spending behavior, and business insights.
 
-📌 Project Overview
+---
 
-🛠 Tech Stack
-✔ Python
-✔ SQL
-✔ Power BI
-✔ Pandas
-✔ NumPy
-✔ Matplotlib
+## 📸 Dashboard Preview
 
-📂 Project Workflow
+![Dashboard](Image/Dashboard.jpeg)
 
-Raw Data
-    ↓
-Python Cleaning
-    ↓
-EDA
-    ↓
+---
+
+## 📌 Project Overview
+
+This project demonstrates the complete data analytics workflow:
+
+- Data Cleaning using Python
+- Exploratory Data Analysis (EDA)
+- SQL-based business analysis
+- Interactive Power BI Dashboard
+- Business insights and visualization
+
+---
+
+## 🛠 Tech Stack
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- SQL
+- SQLite
+- Power BI
+
+---
+
+## 📂 Project Workflow
+
+```
+Raw Dataset
+      │
+      ▼
+Python Data Cleaning
+      │
+      ▼
+Exploratory Data Analysis
+      │
+      ▼
+SQLite Database
+      │
+      ▼
 SQL Analysis
-    ↓
+      │
+      ▼
 Power BI Dashboard
-    ↓
+      │
+      ▼
 Business Insights
+```
 
-📈 Key Insights
+---
 
-📷 Dashboard
+## 📈 Key Insights
 
-📁 Folder Structure
+- Cleaned and processed over **1.29 million transaction records**
+- Identified high-risk and fraudulent transactions
+- Analyzed monthly transaction trends
+- Identified top spending categories
+- Created an interactive Power BI dashboard for business users
 
-🚀 Future Improvements
+---
+
+## 📁 Project Structure
+
+```
+Customer-Transaction-Risk-Analysis/
+│
+├── Image/
+├── Notebook/
+├── PowerBI/
+├── Python/
+├── SQL/
+├── README.md
+├── requirements.txt
+└── .gitignore
+```
+
+---
+
+## 🚀 How to Run
+
+1. Clone the repository
+
+```bash
+git clone https://github.com/Harishsrivaari/Customer-Transaction-Risk-Analysis.git
+```
+
+2. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+3. Run Python scripts
+
+```bash
+python Python/data_cleaning.py
+```
+
+4. Open the Power BI dashboard.
+
+---
+
+## 👨‍💻 Author
+
+**Harish Srivaari M**
+
+- Python
+- SQL
+- Power BI
+- Data Analytics
